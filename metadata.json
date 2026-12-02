@@ -1,0 +1,6 @@
+{
+  "name": "Digital Books Library",
+  "description": "Online digital library for browsing curated books, submitting monthly PKR subscriptions, and downloading protected PDF editions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
